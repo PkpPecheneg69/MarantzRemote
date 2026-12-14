@@ -1,0 +1,10 @@
+MARANTZ REMOTE — VERSION 1.0.0
+
+Lisez le fichier README.md : il contient le guide complet en français, les étapes d'installation, les recommandations pour l'adresse IP, les consignes de sécurité et les informations de compatibilité.
+
+Pour le premier lancement, utilisez Lancer_MarantzRemote.cmd afin de voir les éventuelles erreurs.
+Pour créer l'exécutable Windows, utilisez Construire_EXE.cmd.
+
+IMPORTANT : l'adresse IP est volontairement vide dans cette version publique. Saisissez l'adresse locale de votre amplificateur dans l'application. Le port par défaut est 23.
+
+Si les commandes de la molette Corsair ne sont pas reconnues, consultez la section « Touches multimédias du clavier » du README : sur certains modèles, iCUE doit affecter la molette au contrôle du volume plutôt qu’à la luminosité RGB.
