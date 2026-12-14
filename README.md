@@ -121,10 +121,10 @@ Pour signaler une compatibilité, indiquez le modèle exact, la région/version 
 
 ## Crédits
 
-Projet initialement conçu et validé sur un Marantz NR1710. Le développement a été réalisé avec l'aide de **ChatGPT (OpenAI)** pour l'architecture, la programmation assistée, le débogage et la documentation. Les essais matériels, les retours d'utilisation et les décisions de publication sont assurés par le mainteneur du projet.
+Projet initialement conçu et validé sur un Marantz NR1710. Le développement a été réalisé avec l'aide de **ChatGPT (OpenAI)** (car, vous l'aurez deviné, je ne suis pas programmeur xD) pour l'architecture, la programmation assistée, le débogage et la documentation. Les essais matériels, les retours d'utilisation et les décisions de publication sont assurés par le mainteneur du projet.
 
 ## Licence et marques
 
-Le code de ce projet est distribué sous licence MIT. Voir le fichier `LICENSE`.
+Le code de ce projet est distribué sous licence GNU GPLv3. Voir le fichier `LICENSE`.
 
 Marantz et Denon sont des marques appartenant à leurs propriétaires respectifs. Ce projet est indépendant et n'est ni affilié, ni approuvé, ni soutenu par ces fabricants.
